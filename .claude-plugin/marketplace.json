@@ -1,0 +1,16 @@
+{
+  "name": "quotient",
+  "description": "Quotient's plugin for Claude.",
+  "owner": {
+    "name": "Quotient",
+    "url": "https://www.getquotient.ai"
+  },
+  "plugins": [
+    {
+      "name": "quotient",
+      "source": "./",
+      "description": "Quotient's marketing skills and the Quotient MCP server in one install, so your agent has the tools and the know-how together.",
+      "category": "marketing"
+    }
+  ]
+}
