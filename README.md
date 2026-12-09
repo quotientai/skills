@@ -42,3 +42,7 @@ npx skills add quotientai/skills --skill <skill-name>
 ## Contributing
 
 This repository is a read-only mirror. The skills are written in Quotient's main codebase and published here automatically, so pull requests here can't be merged. To suggest a change or a new skill, open an issue.
+
+## License
+
+[MIT](LICENSE)

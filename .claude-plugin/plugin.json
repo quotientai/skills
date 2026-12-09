@@ -7,6 +7,7 @@
   },
   "homepage": "https://www.getquotient.ai/skills",
   "repository": "https://github.com/quotientai/skills",
+  "license": "MIT",
   "keywords": [
     "marketing",
     "email",
