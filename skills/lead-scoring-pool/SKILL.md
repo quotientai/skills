@@ -17,8 +17,8 @@ metadata:
 
 # Lead Scoring Pool
 
-> Outline only. We're iterating on the content of this skill; each section
-> below lists what it will cover.
+> Outline only. We're iterating on the content of this skill; each section below
+> lists what it will cover.
 
 ## Goal
 
@@ -29,7 +29,8 @@ metadata:
 
 - The Quotient MCP server is connected.
 - The site is instrumented with useful signals. If it isn't, run
-  `/instrument-my-site` first.
+  [instrument-my-site](https://www.getquotient.ai/skills/instrument-my-site.md)
+  first.
 - Decisions only the user can make: what a good-fit lead looks like, and the
   score that counts as sales-ready.
 
@@ -58,4 +59,5 @@ metadata:
 
 ## Related skills
 
-- `/instrument-my-site`: records the activity the model scores.
+- [instrument-my-site](https://www.getquotient.ai/skills/instrument-my-site.md):
+  records the activity the model scores.

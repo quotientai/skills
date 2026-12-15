@@ -1,6 +1,6 @@
 # Quotient Skills
 
-Skills that teach an agent like Claude or ChatGPT to run one marketing job from start to finish with [Quotient](https://www.getquotient.ai) and the rest of your tools. Each one is a `SKILL.md` file in the [Agent Skills](https://agentskills.io) format.
+Skills that teach an agent like Claude, ChatGPT, or Grok Bot to run one marketing job from start to finish with [Quotient](https://www.getquotient.ai) and the rest of your tools. Each one is a `SKILL.md` file in the [Agent Skills](https://agentskills.io) format.
 
 Browse them with descriptions and examples at [getquotient.ai/skills](https://www.getquotient.ai/skills).
 
@@ -17,7 +17,9 @@ claude plugin install quotient@quotient
 
 Then run a skill as `/quotient:<skill-name>`.
 
-**Skills CLI.** Works with Claude Code, Codex, Cursor and any agent that reads skills from your project:
+**Cursor/Grok Bot plugin.** Install from the [Cursor Marketplace](https://cursor.com/marketplace) once approved. In the meantime, add the MCP server manually from [the setup guide](https://www.getquotient.ai/docs/mcp/from-other-apps/setup-instructions#grok-bot) and install skills individually with the CLI below.
+
+**Skills CLI.** Works with Claude Code, Codex, Cursor, Grok Build and any agent that reads skills from your project:
 
 ```bash
 npx skills add quotientai/skills --skill <skill-name>

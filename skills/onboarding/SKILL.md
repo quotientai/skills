@@ -17,8 +17,8 @@ metadata:
 
 # Onboarding
 
-> Outline only. We're iterating on the content of this skill; each section
-> below lists what it will cover.
+> Outline only. We're iterating on the content of this skill; each section below
+> lists what it will cover.
 
 ## Goal
 
@@ -28,14 +28,16 @@ metadata:
 ## Prerequisites
 
 - The Quotient MCP server is connected.
-- Decisions only the user can make: which social accounts and CRM to
-  connect, and which domain to send email from.
+- Decisions only the user can make: which social accounts and CRM to connect,
+  and which domain to send email from.
 
 ## Instructions
 
 ### 1. Install the pixel
 
-- Follow `/instrument-my-site` steps 1 and 2.
+- Read the
+  [instrument-my-site skill](https://www.getquotient.ai/skills/instrument-my-site.md)
+  and follow its steps 1 and 2.
 
 ### 2. Connect accounts
 
@@ -44,20 +46,20 @@ metadata:
 
 ### 3. Set up email DNS
 
-- Find the sending records in Quotient and add them at the user's DNS
-  provider, with a browser if there's no API.
+- Find the sending records in Quotient and add them at the user's DNS provider,
+  with a browser if there's no API.
 
 ### 4. Write brand memories
 
-- Load `memory-skill` with `get-skill`, then write the business's brand,
-  voice, and audience with `create-memory`.
+- Load `memory-skill` with `get-skill`, then write the business's brand, voice,
+  and audience with `create-memory`.
 
 ### 5. Build the first email template
 
-- Ask Quotient's own agent with `a2a-send-message` to build a template from
-  the brand memories.
+- Ask Quotient's own agent with `a2a-send-message` to build a template from the
+  brand memories.
 
 ## Related skills
 
-- `/instrument-my-site`
+- [instrument-my-site](https://www.getquotient.ai/skills/instrument-my-site.md)
 - `/lead-scoring-pool`

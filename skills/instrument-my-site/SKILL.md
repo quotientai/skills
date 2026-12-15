@@ -18,15 +18,15 @@ metadata:
 
 # Instrument My Site
 
-> Outline only. We're iterating on the content of this skill; each section
-> below lists what it will cover.
+> Outline only. We're iterating on the content of this skill; each section below
+> lists what it will cover.
 
 ## Goal
 
 - Every page on the user's site records page views in Quotient.
 - The site's key conversions are tracked as custom events.
-- Known visitors are identified, so their activity is attributed to them and
-  to the marketing that brought them in.
+- Known visitors are identified, so their activity is attributed to them and to
+  the marketing that brought them in.
 
 ## Prerequisites
 
@@ -50,12 +50,12 @@ metadata:
 - Work out how the site is built: static HTML, React, Next.js, or a site
   builder.
 - Install the right way for that stack and link to the matching guide:
-  - Script tag: https://www.getquotient.ai/docs/analytics/on-site-tracking/custom-website.md
+  - Script tag:
+    https://www.getquotient.ai/docs/analytics/on-site-tracking/custom-website.md
   - React and Next.js: https://www.getquotient.ai/docs/sdk/react.md
   - Webflow, Framer, WordPress, Wix, Google Tag Manager: the matching page under
     https://www.getquotient.ai/docs/analytics/on-site-tracking.md
-- Deploy, then call `check-website-tracking` again to confirm page views
-  arrive.
+- Deploy, then call `check-website-tracking` again to confirm page views arrive.
 
 ### 3. Find the actions worth tracking
 

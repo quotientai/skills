@@ -1,0 +1,20 @@
+{
+  "name": "quotient",
+  "description": "Quotient's marketing skills and the Quotient MCP server in one install, so your agent has the tools and the know-how together.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Quotient",
+    "email": "support@getquotient.ai"
+  },
+  "homepage": "https://www.getquotient.ai/skills",
+  "repository": "https://github.com/quotientai/skills",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "email",
+    "analytics",
+    "crm",
+    "quotient"
+  ],
+  "logo": "assets/logo.png"
+}
