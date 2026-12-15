@@ -35,7 +35,8 @@ npx skills add quotientai/skills --skill <skill-name>
 
 ### Lead Nurture
 
-- [`lead-scoring-pool`](skills/lead-scoring-pool/SKILL.md): Lead Scoring Pool. [Read more](https://www.getquotient.ai/skills/lead-scoring-pool)
+- [`welcome-series`](skills/welcome-series/SKILL.md): Build a Welcome Series. [Read more](https://www.getquotient.ai/skills/welcome-series)
+- [`lead-scoring`](skills/lead-scoring/SKILL.md): Build a Lead Scoring Model. [Read more](https://www.getquotient.ai/skills/lead-scoring)
 
 ### Analytics & Measurement
 

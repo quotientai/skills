@@ -62,4 +62,4 @@ metadata:
 ## Related skills
 
 - [instrument-my-site](https://www.getquotient.ai/skills/instrument-my-site.md)
-- `/lead-scoring-pool`
+- [lead-scoring](https://www.getquotient.ai/skills/lead-scoring.md)

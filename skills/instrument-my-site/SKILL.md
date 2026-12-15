@@ -83,5 +83,6 @@ metadata:
 
 ## Related skills
 
-- `/lead-scoring-pool`: uses these events to score leads.
+- [lead-scoring](https://www.getquotient.ai/skills/lead-scoring.md): uses these
+  events to score leads.
 - `/marketing-dashboard`: reports on the traffic and conversions recorded here.
